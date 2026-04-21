@@ -1,0 +1,5 @@
+argocd_server_addr = "localhost:8080"
+argocd_username    = "admin"
+argocd_password    = "YOUR_ARGOCD_PASSWORD"
+git_repo_url       = "https://github.com/YOUR_USER/sandbox-argocd.git"
+git_revision       = "main"
