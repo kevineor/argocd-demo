@@ -25,5 +25,5 @@ variable "git_repo_url" {
 variable "git_revision" {
   description = "Git branch, tag, or commit SHA to sync"
   type        = string
-  default     = "main"
+  default     = "master"
 }
